@@ -1,0 +1,22 @@
+{
+  "bills": [
+    {
+      "items": "biriyani",
+      "no": 3,
+      "price": "390",
+      "id": 1
+    },
+    {
+      "items": "chicken pizza",
+      "no": "1",
+      "price": "180",
+      "id": 2
+    },
+    {
+      "items": "Alfam mandi ",
+      "no": "1 full",
+      "price": "790",
+      "id": 3
+    }
+  ]
+}
